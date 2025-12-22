@@ -1,0 +1,33 @@
+# Composer
+/vendor/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHPStorm
+*.iml
+
+# Magento generated and runtime
+/var/
+/generated/
+/pub/static/
+/node_modules/
+
+# Logs and temp
+*.log
+*.cache
+*.tmp
+
+# Secrets and env
+.env
+.env.local
+.env.*.local
+
+# Editor swap files
+*~
+*.swp

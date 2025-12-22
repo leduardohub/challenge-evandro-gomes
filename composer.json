@@ -6,6 +6,9 @@
   "require": {
     "magento/framework": "*"
   },
+  "require-dev": {
+    "phpunit/phpunit": "^9.0"
+  },
   "autoload": {
     "files": [
       "registration.php"
@@ -13,5 +16,16 @@
     "psr-4": {
       "DigitalHub\\RuleByDevice\\": ""
     }
-  }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "DigitalHub\\RuleByDevice\\Test\\": "Test/"
+    }
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://repo.magento.com/"
+    }
+  ]
 }
